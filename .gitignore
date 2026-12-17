@@ -1,0 +1,20 @@
+# Only the public code, documentation and reviewed screenshots belong here.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/dejaview.py
+!/phantom.py
+!/landmark_workbench/
+!/eom_workbench/
+!/tests/
+!/docs/
+!/docs/images/
+!/landmark_workbench/*.py
+!/eom_workbench/*.py
+!/tests/test_*.py
+!/docs/*.md
+!/landmark_workbench/DejaView-logo.png
+!/docs/images/registration.png
+!/docs/images/segmentation.png

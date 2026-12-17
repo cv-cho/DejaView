@@ -1,0 +1,8 @@
+numpy>=1.26,<3
+scipy>=1.11,<2
+scikit-image>=0.23,<1
+SimpleITK>=2.4,<3
+matplotlib>=3.8,<4
+pydicom>=3,<4
+PyQt6>=6.6,<7
+QtPy>=2.4,<3
